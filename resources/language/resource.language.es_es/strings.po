@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-05-14 16:44+0000\n"
+"PO-Revision-Date: 2026-12-20 10:53+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-look-and-feel/screensaver-digitalclock/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Digital clock screensaver"
@@ -40,7 +40,7 @@ msgstr "Formato"
 
 msgctxt "#32005"
 msgid "Additional Information"
-msgstr "Información adicional"
+msgstr "Información Adicional"
 
 # empty strings from id 32006 to 32009
 msgctxt "#32010"
@@ -54,7 +54,7 @@ msgstr "Segundo plano"
 # empty strings from id 32021 to 32024
 msgctxt "#32025"
 msgid "Extra Options"
-msgstr "Opciones adicionales"
+msgstr "Opciones Adicionales"
 
 msgctxt "#32100"
 msgid "Movement on the screen"
@@ -266,7 +266,7 @@ msgstr "Activar información de memoria libre"
 
 msgctxt "#32263"
 msgid "Enable movie library information"
-msgstr "Activar información de la biblioteca de películas"
+msgstr "Activar información de la colección de películas"
 
 msgctxt "#32264"
 msgid "Enable TV show library information"
@@ -274,7 +274,7 @@ msgstr "Activar información de la colección de programas de TV"
 
 msgctxt "#32265"
 msgid "Enable music library information"
-msgstr "Activar información de la biblioteca de música"
+msgstr "Activar información de la colección de música"
 
 msgctxt "#32266"
 msgid "Enable CPU temperature"
@@ -618,7 +618,7 @@ msgstr "Fanart aleatorio de artista musical"
 
 msgctxt "#32584"
 msgid "Random fanart of all media types"
-msgstr "Fanart aleatorio de todo tipo de medios"
+msgstr "Fanart aleatorio de todo tipo de contenido"
 
 # empty strings from id 32585 to 32599
 msgctxt "#32600"
@@ -631,7 +631,7 @@ msgstr "Cerrar sesión"
 
 msgctxt "#32611"
 msgid "Stop now playing media"
-msgstr "Detener ahora la reproducción"
+msgstr "Detener el contenido en reproducción"
 
 msgctxt "#32612"
 msgid "Log out after (minutes)"
@@ -651,7 +651,7 @@ msgstr "Apagar pantalla a través de CEC"
 
 msgctxt "#32631"
 msgid "Stop now playing media"
-msgstr "Detener ahora la reproducción"
+msgstr "Detener el contenido en reproducción"
 
 msgctxt "#32632"
 msgid "Turn off screen via CEC after (minutes)"
